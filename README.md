@@ -1,6 +1,7 @@
 
 # Hello everyone! 👋
-I'm **Graziano** and I ❤ to code and learn new stuff 👨🏻‍💻 
+
+I'm **Graziano** and I ❤ to code and learn new stuff 👨🏻‍💻
 
 I'm a passionate Python developer focussed on Data Engineering, Machine (Deep) Learning, Data Science and MLOps. I worked in the domain of Computer Vision and Time Series Forecasting.
 
@@ -8,15 +9,28 @@ I'm a passionate Python developer focussed on Data Engineering, Machine (Deep) L
 
 I believe in Free and Open Source Software and I'm always looking to contribute to interesting projects!
 
-
-
-
 ## 🔗 Links
+
 [![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=github&logoColor=white)](https://montanarograziano.github.io)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/graziano-montanaro-05255317a/)
 [![scholar](https://img.shields.io/badge/-Google%20Scholar-red?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=it&authuser=2&user=lpNu0JwAAAAJ)
+
 #
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=montanarograziano&theme=dracula)
+## 🚀 Projects I've worked on
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=montanarograziano&theme=dracula)
+- **[DuckLake Playground](https://github.com/montanarograziano/ducklake_playground)** — Streaming data generation, DuckLake writes, and interactive demos built around DuckDB.
+- **[Finance Tracker](https://github.com/montanarograziano/expenses)** — A deploy-it-yourself personal finance app for expenses, income, recurring transactions, imports, simulations, and net worth.
+- **[PagoMutuo](https://github.com/montanarograziano/pagomutuo)** — A privacy-first Italian mortgage calculator with amortization, affordability, early repayment, and rent-versus-buy analysis. [Live demo](https://pagomutuo.netlify.app/).
+- **[Poor Man Lakehouse](https://github.com/montanarograziano/poor-man-lakehouse)** — A composable local lakehouse built with Python, Polars, DuckDB, Delta Lake, Iceberg, and MinIO.
+- **[Spark Query Plan Visualizer](https://github.com/montanarograziano/spark_plan_viz)** — An interactive visualizer for Spark DataFrame execution plans and optimization opportunities.
+- **[Multimodal Alzheimer’s Detection](https://github.com/montanarograziano/Multimodal-approach-for-AD)** — Research code for 3D MRI and amyloid PET classification with SHAP and Grad-CAM explainability.
+
+## 🎤 Talks
+
+- **[DuckLake: The Lakehouse That Finally Embraces the Database](https://www.youtube.com/watch?v=SJ9VqyQMTw8)** — PyCon Italia talk on DuckLake, SQL-based catalogs, object storage, ACID transactions, schema evolution, and time travel.
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=montanarograziano&theme=dracula" alt="GitHub stats" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=montanarograziano&theme=dracula" alt="Most used languages" width="49%">
+</div>
