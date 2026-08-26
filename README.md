@@ -19,11 +19,11 @@ I believe in Free and Open Source Software and I'm always looking to contribute 
 
 ## 🚀 Projects I've worked on
 
-- **[Italy Dashboard](https://github.com/montanarograziano/italy-dashboard)** — A snapshot-first data platform unifying official Italian statistics (ISTAT, INPS, MUR, Open-Meteo/Copernicus) for public-source verification. [Live demo](https://montanarograziano.github.io/italy-dashboard/).
+- **[Italy Dashboard](https://github.com/montanarograziano/italy-dashboard)** — A reproducible public-data platform unifying official Italian statistics from ISTAT, INPS, MUR, and weather providers, with CI-enforced provenance checks. [Live demo](https://montanarograziano.github.io/italy-dashboard/).
 - **[DuckLake Playground](https://github.com/montanarograziano/ducklake_playground)** — Streaming data generation, DuckLake writes, and interactive demos built around DuckDB.
 - **[Finance Tracker](https://github.com/montanarograziano/finance-tracker)** — A deploy-it-yourself personal finance app for expenses, income, recurring transactions, imports, simulations, and net worth. [Live demo](https://montanarograziano.github.io/finance-tracker/).
 - **[PagoMutuo](https://github.com/montanarograziano/pagomutuo)** — A privacy-first Italian mortgage calculator with amortization, affordability, early repayment, and rent-versus-buy analysis. [Live demo](https://montanarograziano.github.io/pagomutuo/).
-- **[Poor Man Lakehouse](https://github.com/montanarograziano/poor-man-lakehouse)** — A composable local lakehouse built with Python, Polars, DuckDB, Delta Lake, Iceberg, and MinIO.
+- **[Poor Man's Lakehouse](https://github.com/montanarograziano/poor-man-lakehouse)** — A composable open-source lakehouse spanning local and AWS deployments, unifying four catalog backends, Iceberg and Delta Lake, and Spark, Polars, DuckDB, and Ibis access through a tested Python connector.
 - **[Spark Query Plan Visualizer](https://github.com/montanarograziano/spark_plan_viz)** — An interactive visualizer for Spark DataFrame execution plans and optimization opportunities.
 - **[Multimodal Alzheimer’s Detection](https://github.com/montanarograziano/Multimodal-approach-for-AD)** — Research code for 3D MRI and amyloid PET classification with SHAP and Grad-CAM explainability.
 - **[Tombola Calculator](https://github.com/montanarograziano/tombola-calculator)** — A privacy-friendly Italian Tombola prize pool calculator that preserves minimum prizes and practical rounding. [Live demo](https://montanarograziano.github.io/tombola-calculator/).
