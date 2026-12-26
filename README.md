@@ -30,7 +30,8 @@ I believe in Free and Open Source Software and I'm always looking to contribute 
 
 ## 🎤 Talks
 
-- **[DuckLake: The Lakehouse That Finally Embraces the Database](https://www.youtube.com/watch?v=SJ9VqyQMTw8)** — PyCon Italia talk on DuckLake, SQL-based catalogs, object storage, ACID transactions, schema evolution, and time travel.
+- **[DuckLake: The Lakehouse That Finally Embraces the Database](https://www.youtube.com/watch?v=SJ9VqyQMTw8)** — PyCon Italia 2026
+- **[DuckLake: The Lakehouse That Finally Embraces the Database](https://www.youtube.com/watch?v=HcuoRfjS8GA)** — PyData Amsterdam 2026
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=montanarograziano&theme=dracula" alt="GitHub stats" width="49%">
